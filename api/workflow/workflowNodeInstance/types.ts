@@ -1,0 +1,85 @@
+// 流程节点实例表
+export interface WorkflowNodeInstanceInfo {
+  // 主键ID
+  Id?: string
+  // 流程实例ID
+  InstanceId?: string
+  // 节点ID
+  NodeId?: string
+  // 节点名称
+  NodeName?: string
+  // 节点类型
+  NodeType?: string
+  // 处理人ID
+  Assignee?: string
+  // 处理人姓名
+  AssigneeName?: string
+  // 节点状态：0-待处理，1-已处理，2-已跳过，3-已退回
+  Status?: number
+  // 处理动作：AGREE-同意，REFUSE-拒绝，RETURN-退回，TRANSFER-转交
+  Action?: string
+  // 处理意见
+  ActionRemark?: string
+  // 表单数据快照
+  FormDataSnapshot?: string
+  // 节点开始时间
+  StartTime?: string
+  // 节点完成时间
+  EndTime?: string
+  // 处理时长(分钟)
+  Duration?: number
+  // 前驱节点ID
+  PreviousNodeId?: string
+  // 后继节点ID
+  NextNodeId?: string
+  // 是否当前节点
+  IsCurrent?: number
+  // 创建时间
+  CreateTime?: string
+  // 更新时间
+  UpdateTime?: string
+  // 表单数据权限
+  FormPerms?: string
+}
+
+// 流程节点实例表参数
+export interface WorkflowNodeInstanceRequestParam extends PageRequestParam {
+  // 主键ID
+  Id?: string
+  // 流程实例ID
+  InstanceId?: string
+  // 节点ID
+  NodeId?: string
+  // 节点名称
+  NodeName?: string
+  // 节点类型
+  NodeType?: string
+  // 处理人ID
+  Assignee?: string
+  // 处理人姓名
+  AssigneeName?: string
+  // 节点状态：0-待处理，1-已处理，2-已跳过，3-已退回
+  Status?: number
+  // 处理动作：AGREE-同意，REFUSE-拒绝，RETURN-退回，TRANSFER-转交
+  Action?: string
+  // 处理意见
+  ActionRemark?: string
+  // 表单数据快照
+  FormDataSnapshot?: string
+  // 节点开始时间
+  StartTime?: string
+  // 节点完成时间
+  EndTime?: string
+  // 处理时长(分钟)
+  Duration?: number
+  // 前驱节点ID
+  PreviousNodeId?: string
+  // 后继节点ID
+  NextNodeId?: string
+  // 是否当前节点
+  IsCurrent?: number
+  // 创建时间
+  CreateTime?: string
+  // 更新时间
+  UpdateTime?: string
+}

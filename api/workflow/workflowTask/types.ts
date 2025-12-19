@@ -1,0 +1,71 @@
+// 工作流任务表
+export interface WorkflowTaskInfo {
+  // 主键ID
+  Id?: string
+  // 流程实例ID
+  InstanceId?: string
+  // 节点ID
+  NodeId?: string
+  // 任务名称
+  Name?: string
+  // 任务处理人
+  Assignee?: string
+  // 状态
+  Status?: string
+  // 处理结果
+  Result?: string
+  // 处理意见
+  Comment?: string
+  // 表单数据
+  FormData?: string
+  // 开始时间
+  StartTime?: string
+  // 结束时间
+  EndTime?: string
+  // 到期时间
+  DueTime?: string
+  // 创建时间
+  CreateTime?: string
+  // 创建人
+  Creator?: string
+  // 更新时间
+  UpdateTime?: string
+  // 更新人
+  Updator?: string
+}
+
+// 工作流任务表参数
+export interface WorkflowTaskRequestParam extends PageRequestParam {
+  // 主键ID
+  Id?: string
+  // 流程实例ID
+  InstanceId?: string
+  // 节点ID
+  NodeId?: string
+  // 任务名称
+  Name?: string
+  // 任务处理人
+  Assignee?: string
+  // 状态
+  Status?: string
+  // 处理结果
+  Result?: string
+  // 处理意见
+  Comment?: string
+  // 表单数据
+  FormData?: string
+  // 开始时间
+  StartTime?: string
+  // 结束时间
+  EndTime?: string
+  // 到期时间
+  DueTime?: string
+  // 创建时间
+  CreateTime?: string
+  // 创建人
+  Creator?: string
+  // 更新时间
+  UpdateTime?: string
+  // 更新人
+  Updator?: string
+}

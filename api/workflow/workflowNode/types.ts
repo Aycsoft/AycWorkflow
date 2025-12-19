@@ -1,0 +1,63 @@
+// 工作流节点配置
+export interface WorkflowNodeInfo {
+  // 主键ID
+  Id?: string
+  // 工作流ID
+  WorkflowId?: string
+  // 节点名称
+  Name?: string
+  // 节点类型
+  Type?: string
+  // 上一个节点
+  PrevNodeId?: string
+  // 下一个节点
+  NextNodeId?: string
+  // 表单ID
+  FormId?: string
+  // 审批人类型
+  AssigneeType?: string
+  // 审批人
+  AssigneeValue?: string
+  // 是否并行审批
+  IsParallel?: string
+  // 创建时间
+  CreateTime?: string
+  // 创建人
+  Creator?: string
+  // 更新时间
+  UpdateTime?: string
+  // 更新人
+  Updator?: string
+}
+
+// 工作流节点配置参数
+export interface WorkflowNodeRequestParam extends PageRequestParam {
+  // 主键ID
+  Id?: string
+  // 工作流ID
+  WorkflowId?: string
+  // 节点名称
+  Name?: string
+  // 节点类型
+  Type?: string
+  // 上一个节点
+  PrevNodeId?: string
+  // 下一个节点
+  NextNodeId?: string
+  // 表单ID
+  FormId?: string
+  // 审批人类型
+  AssigneeType?: string
+  // 审批人
+  AssigneeValue?: string
+  // 是否并行审批
+  IsParallel?: string
+  // 创建时间
+  CreateTime?: string
+  // 创建人
+  Creator?: string
+  // 更新时间
+  UpdateTime?: string
+  // 更新人
+  Updator?: string
+}
